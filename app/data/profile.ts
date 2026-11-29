@@ -31,7 +31,7 @@ export const profile = {
   location: "West Jakarta, Indonesia",
   portraitUrl: "/images/profile.jpeg",
   linkedin: "https://linkedin.com/in/hikmalalfatih",
-  github: "",
+  github: "https://github.com/hikmalalfatih",
   instagram: "",
   spotifyEmbedUrl:
     "https://open.spotify.com/embed/playlist/41SqSul9i9tlw7RVt7sBkZ?utm_source=generator&theme=0",
@@ -120,6 +120,16 @@ export const education: Education[] = [
 ];
 
 export const projects: PortfolioProject[] = [
+  {
+    title: "AlfaSaku",
+    subtitle: "Pencatat keuangan gratis · alfasaku.my.id",
+    description:
+      "A free finance-tracker PWA in Indonesian: income and expenses, budgets, subscriptions with automatic monthly charges, assets, and a finance Q&A — no account, no server, no paywall. Data stays on the user's device, with optional Gmail sync and Google Drive backup.",
+    image: "/projects/alfasaku.png",
+    preview: "azul-home",
+    tags: ["PWA", "Vanilla JS", "IndexedDB"],
+    href: "https://alfasaku.my.id",
+  },
   {
     title: "Azul Home",
     subtitle: "Ruang Temu — rumah kecil kita",
