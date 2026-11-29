@@ -1026,6 +1026,15 @@ video {
   flex-shrink: 0;
 }
 
+.row-item--work video {
+  width: 280px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+  display: block;
+  background: #000;
+}
+
 .cinematic__img {
   width: 100%;
   height: 100%;
@@ -1151,6 +1160,10 @@ video {
   }
 
   .row-item--work img {
+    width: 100%;
+  }
+
+  .row-item--work video {
     width: 100%;
   }
 

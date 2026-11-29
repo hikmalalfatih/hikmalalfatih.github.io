@@ -550,6 +550,23 @@
     update();
   }
 
+  function initWorkVideos() {
+    var videos = document.querySelectorAll('.row-item--work video');
+    if (!videos.length || !('IntersectionObserver' in window)) return;
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var video = entry.target;
+        if (entry.isIntersecting) {
+          var p = video.play();
+          if (p && p.catch) p.catch(function () {});
+        } else {
+          video.pause();
+        }
+      });
+    }, { threshold: 0.25 });
+    videos.forEach(function (video) { observer.observe(video); });
+  }
+
   function init() {
     initPreloader(function () {
       initHero();
@@ -563,6 +580,7 @@
       initScrollProgress();
       initNavSpy();
       initToTop();
+      initWorkVideos();
       requestIdle(function () { initSmoothAnchors(); });
     });
   }
