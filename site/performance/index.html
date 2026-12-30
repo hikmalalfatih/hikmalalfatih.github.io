@@ -97,6 +97,11 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
 .skel-track{animation:shimmer 1.4s linear infinite}
 .chip{transition:transform .25s,background .25s,color .25s}
 .chip:hover{transform:translateY(-3px) scale(1.04);background:var(--ink);color:#fff}
+.cat-groups{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin-top:10px}
+.cat-group h3{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin-bottom:10px}
+.cat-chip{opacity:0}
+.in .cat-chip{animation:rise .6s cubic-bezier(.22,1,.36,1) both}
+@media(max-width:780px){.cat-groups{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}.reveal{opacity:1}.line-path,.donut-ring{stroke-dashoffset:0}.area-path{opacity:1}.pt,.cov-bar{transform:none}}
 </style>
 </head>
@@ -206,16 +211,16 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
     <div class="card white soon">
       <span class="soon-badge">Coming soon</span>
       <h2>Issue-category breakdown</h2>
-      <p class="sub">My personal repair report is being set up. Once it lands, this chart will show the issue categories I handle most, updated monthly as rounded public aggregates.</p>
-      <div class="skel" aria-label="Coming soon: issue category chart placeholder">
-        <div class="skel-row"><span>Display</span><div class="skel-track"></div><span class="skel-val">—</span></div>
-        <div class="skel-row"><span>Camera</span><div class="skel-track"></div><span class="skel-val">—</span></div>
-        <div class="skel-row"><span>Battery</span><div class="skel-track"></div><span class="skel-val">—</span></div>
-        <div class="skel-row"><span>Face ID &amp; Touch</span><div class="skel-track"></div><span class="skel-val">—</span></div>
-        <div class="skel-row"><span>Audio</span><div class="skel-track"></div><span class="skel-val">—</span></div>
-        <div class="skel-row"><span>Charging &amp; Power</span><div class="skel-track"></div><span class="skel-val">—</span></div>
+      <p class="sub">My personal repair report is being set up. Once it lands, this chart will break my work down across 32 issue categories, updated monthly as rounded public aggregates.</p>
+      <div class="cat-groups" aria-label="Coming soon: issue categories preview">
+        <div class="cat-group"><h3>Display</h3><div class="chips"><span class="chip cat-chip" style="animation-delay:0.045s">Display Status</span><span class="chip cat-chip" style="animation-delay:0.090s">Front Screen Glass</span><span class="chip cat-chip" style="animation-delay:0.135s">Color & Brightness</span><span class="chip cat-chip" style="animation-delay:0.180s">Dead/Bright/Dark Pixel</span><span class="chip cat-chip" style="animation-delay:0.225s">Pressure Marks / LCD Leakage</span><span class="chip cat-chip" style="animation-delay:0.270s">Screen Originality</span><span class="chip cat-chip" style="animation-delay:0.315s">Burn-in / Image Retention</span><span class="chip cat-chip" style="animation-delay:0.360s">Touch Function</span></div></div>
+        <div class="cat-group"><h3>Camera</h3><div class="chips"><span class="chip cat-chip" style="animation-delay:0.405s">Front Camera</span><span class="chip cat-chip" style="animation-delay:0.450s">Rear Main Camera</span><span class="chip cat-chip" style="animation-delay:0.495s">Telephoto Camera</span><span class="chip cat-chip" style="animation-delay:0.540s">Ultra Wide Camera</span><span class="chip cat-chip" style="animation-delay:0.585s">Camera Lens Glass</span><span class="chip cat-chip" style="animation-delay:0.630s">Flash</span><span class="chip cat-chip" style="animation-delay:0.675s">Portrait/Night Mode</span></div></div>
+        <div class="cat-group"><h3>Battery & Power</h3><div class="chips"><span class="chip cat-chip" style="animation-delay:0.000s">Battery Condition</span><span class="chip cat-chip" style="animation-delay:0.045s">Battery Physical Condition</span><span class="chip cat-chip" style="animation-delay:0.090s">Power Button</span><span class="chip cat-chip" style="animation-delay:0.135s">Power On Status</span><span class="chip cat-chip" style="animation-delay:0.180s">Wired Charging</span></div></div>
+        <div class="cat-group"><h3>Body</h3><div class="chips"><span class="chip cat-chip" style="animation-delay:0.225s">Frame/Housing</span><span class="chip cat-chip" style="animation-delay:0.270s">Back Cover</span><span class="chip cat-chip" style="animation-delay:0.315s">Body Structure</span></div></div>
+        <div class="cat-group"><h3>Audio & Controls</h3><div class="chips"><span class="chip cat-chip" style="animation-delay:0.360s">Speaker</span><span class="chip cat-chip" style="animation-delay:0.405s">Earpiece / Speaker</span><span class="chip cat-chip" style="animation-delay:0.450s">Earpiece</span><span class="chip cat-chip" style="animation-delay:0.495s">Silent Switch</span><span class="chip cat-chip" style="animation-delay:0.540s">Volume Buttons</span></div></div>
+        <div class="cat-group"><h3>Sensors & Other</h3><div class="chips"><span class="chip cat-chip" style="animation-delay:0.585s">Face ID</span><span class="chip cat-chip" style="animation-delay:0.630s">NFC</span><span class="chip cat-chip" style="animation-delay:0.675s">Compass</span><span class="chip cat-chip" style="animation-delay:0.000s">Purchase Channel</span></div></div>
       </div>
-      <p class="note">Categories preview only. No numbers yet, nothing invented.</p>
+      <p class="note">32 categories tracked. Preview only. No numbers yet, nothing invented.</p>
     </div>
   </section>
 
