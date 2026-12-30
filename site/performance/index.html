@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hikmal — Repair Performance</title>
-<meta name="description" content="Hikmal, Technical Consultant in Quality Inspection and Repair at Kitar, Jakarta. Apple device inspection, diagnostics, and board-level repair performance, December 2026.">
+<meta name="description" content="Hikmal, Technical Consultant in Quality Inspection and Repair at Kitar, Jakarta. Apple device inspection, diagnostics, and board-level repair performance since 10 December 2026.">
 <link rel="canonical" href="https://hikmalalfatih.github.io/performance/">
 <link rel="icon" href="/favicon-32x32.png">
 <style>
@@ -102,6 +102,31 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
 .cat-chip{opacity:0}
 .in .cat-chip{animation:rise .6s cubic-bezier(.22,1,.36,1) both}
 @media(max-width:780px){.cat-groups{grid-template-columns:1fr}}
+
+/* Mobile */
+html,body{overflow-x:hidden;max-width:100%}
+img,svg{max-width:100%}
+@media(max-width:780px){
+  .wrap{padding:20px 16px 44px}
+  nav{padding-bottom:26px}
+  h1{font-size:clamp(38px,12vw,54px)}
+  .lede{font-size:16px}
+  .card{padding:19px;border-radius:19px}
+  .kpis{margin-top:28px}
+  .donut-wrap svg{max-width:210px}
+  .mini li{gap:12px}
+  .mini b{text-align:right}
+  footer{flex-direction:column}
+  .chip{padding:8px 12px;font-size:12.5px}
+  .rows li{gap:12px}
+}
+@media(max-width:400px){
+  .wrap{padding:18px 14px 40px}
+  .brand{letter-spacing:.1em}
+  .pill{font-size:12px;padding:7px 11px}
+  .num{font-size:42px}
+  h2{font-size:20px}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}.reveal{opacity:1}.line-path,.donut-ring{stroke-dashoffset:0}.area-path{opacity:1}.pt,.cov-bar{transform:none}}
 </style>
 </head>
@@ -112,7 +137,7 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
     <a href="/">Portfolio ↗</a>
   </nav>
 
-  <p class="kicker">Repair Performance · December 2026</p>
+  <p class="kicker">Repair Performance · Since 10 December 2026</p>
   <h1>140+ units.<br>Three weeks.</h1>
   <p class="lede">Technical Consultant in the Quality Inspection and Repair Team at Kitar, Jakarta. I inspect and repair Apple devices, diagnose from symptoms and system logs before replacing parts, and isolate faults across flex cables, modules, and the logic board.</p>
   <div class="pills">
@@ -123,7 +148,7 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
   </div>
 
   <section class="grid reveal kpis" aria-label="Key numbers">
-    <div class="card"><div class="num" data-count="140" data-suffix="+">0+</div><div class="label">units handled in the first three weeks</div></div>
+    <div class="card"><div class="num" data-count="140" data-suffix="+">0+</div><div class="label">units handled since 10 Dec 2026</div></div>
     <div class="card"><div class="num" data-count="47" data-prefix="~">~0</div><div class="label">units per week on average</div></div>
     <div class="card"><div class="num" data-count="5">0</div><div class="label">inspection areas on every unit</div></div>
   </section>
@@ -131,7 +156,7 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
   <section class="grid reveal cols">
     <div class="card white">
       <h2>Cumulative throughput</h2>
-      <p class="sub">Units handled across the first three weeks, at average pace.</p>
+      <p class="sub">Units handled 10–30 December 2026, at average pace.</p>
       <svg viewBox="0 0 640 320" role="img" aria-label="Area chart: cumulative units rising from about 47 in week 1 to 94 in week 2 and 140 plus in week 3">
         <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a0a" stop-opacity=".16"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/></linearGradient></defs>
         <g stroke="#e5e7eb" stroke-width="1">
@@ -166,7 +191,7 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
         <ul class="mini">
           <li><span>Total handled</span><b>140+</b></li>
           <li><span>Weekly average</span><b>~47</b></li>
-          <li><span>Period</span><b>3 weeks</b></li>
+          <li><span>Period</span><b>10–30 Dec 2026</b></li>
           <li><span>Updated</span><b>30 Dec 2026</b></li>
         </ul>
       </div>
@@ -198,7 +223,7 @@ nav,.kicker,h1,.lede,.pills{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
 
     <div class="card">
       <h2>Diagnostic patterns</h2>
-      <p class="sub">Anonymized cases, December 2026.</p>
+      <p class="sub">Anonymized cases since 10 December 2026.</p>
       <ul class="rows">
         <li><span class="idx">01</span><div><b>Recurring restarts</b><span>Panic-log analysis to trace the failing subsystem.</span></div></li>
         <li><span class="idx">02</span><div><b>Dead compass</b><span>Magnetometer and magnetic-interference isolation.</span></div></li>
