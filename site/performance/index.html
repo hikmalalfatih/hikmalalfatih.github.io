@@ -4,108 +4,167 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hikmal — Repair Performance</title>
-<meta name="description" content="Hikmal, Technical Consultant in Quality Inspection and Repair at Kitar, Jakarta. Apple device inspection, diagnostics, and board-level repair.">
+<meta name="description" content="Hikmal, Technical Consultant in Quality Inspection and Repair at Kitar, Jakarta. Apple device inspection, diagnostics, and board-level repair performance, December 2026.">
 <link rel="canonical" href="https://hikmalalfatih.github.io/performance/">
 <link rel="icon" href="/favicon-32x32.png">
 <style>
-:root{--bg:#0a0a0a;--panel:#141414;--panel2:#1c1c1c;--line:#2a2a2a;--text:#f5f5f5;--muted:#a3a3a3;--soft:#d4d4d4}
+:root{--ink:#0a0a0a;--grey:#6b7280;--soft:#f7f7f7;--line:#e5e7eb;--mid:#9ca3af}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 56px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:6px 0 28px}
-.brand{font-weight:800;letter-spacing:.14em;font-size:14px}
-nav a{color:var(--muted);text-decoration:none;font-size:14px}
-nav a:hover{color:var(--text)}
-.kicker{color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:700}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.02em;margin:12px 0 14px}
-.lede{color:var(--soft);font-size:clamp(16px,2.4vw,19px);max-width:720px}
-.meta{color:var(--muted);font-size:14px;margin-top:14px}
-.grid{display:grid;gap:16px;margin-top:28px}
-.kpis{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.kpi .num{font-size:clamp(34px,5vw,48px);font-weight:800;letter-spacing:-.02em}
-.kpi .label{color:var(--muted);font-size:14px;margin-top:4px}
-h2{font-size:20px;letter-spacing:-.01em;margin-bottom:6px}
-.sub{color:var(--muted);font-size:14px;margin-bottom:18px}
-.cols{grid-template-columns:1.2fr .8fr}
-.bar-row{display:grid;grid-template-columns:150px 1fr 64px;align-items:center;gap:12px;margin:14px 0;font-size:14px}
-.bar-track{background:var(--panel2);border-radius:999px;height:16px;overflow:hidden}
-.bar{height:100%;background:#f5f5f5;border-radius:999px}
-.bar.grey{background:#737373}
-.bar-val{text-align:right;font-weight:700}
-.note{color:var(--muted);font-size:13px;margin-top:14px}
-ul{list-style:none}
-li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--soft);font-size:15px}
-li:last-child{border-bottom:0}
-li b{color:var(--text)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chip{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:7px 13px;font-size:13px;color:var(--soft)}
-.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.step .when{color:var(--muted);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
-.step p{color:var(--soft);font-size:15px;margin-top:8px}
-footer{color:var(--muted);font-size:13px;margin-top:34px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:var(--soft)}
-@media(max-width:760px){.kpis,.cols,.timeline{grid-template-columns:1fr}.bar-row{grid-template-columns:110px 1fr 56px}}
+body{background:#fff;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:26px 22px 54px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-bottom:34px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.13em;font-size:14px}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:16px;letter-spacing:0}
+nav a{color:var(--grey);text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover{color:var(--ink)}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);font-weight:800;letter-spacing:-.045em;line-height:.98;margin:14px 0 18px;max-width:820px}
+.lede{color:#374151;font-size:clamp(16px,2.3vw,19px);max-width:720px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{background:var(--ink);color:#fff;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700}
+.pill.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.grid{display:grid;gap:16px;margin-top:16px}
+.kpis{grid-template-columns:repeat(3,1fr);margin-top:36px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card.white{background:#fff}
+.num{font-size:clamp(40px,6vw,58px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.label{color:var(--grey);font-size:14px;margin-top:8px}
+h2{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--grey);font-size:14px;margin:5px 0 18px}
+.cols{grid-template-columns:1.35fr .85fr}
+svg{width:100%;height:auto;display:block}
+.axis{font-size:12px;fill:var(--grey);font-weight:600}
+.val{font-size:14px;fill:var(--ink);font-weight:800}
+.note{color:var(--grey);font-size:13px;margin-top:14px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--grey);font-weight:600;margin-bottom:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ink);margin-right:7px}
+.dot.grey{background:var(--mid)}
+.rows{list-style:none}
+.rows li{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0;padding-bottom:2px}
+.idx{font-weight:800;color:var(--mid);font-size:14px;padding-top:2px}
+.rows b{display:block;font-size:16px;letter-spacing:-.01em}
+.rows span{color:var(--grey);font-size:14px}
+.donut-wrap{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:center}
+.donut-center{font-size:30px;font-weight:800;fill:var(--ink)}
+.donut-sub{font-size:11px;fill:var(--grey);font-weight:700;letter-spacing:.08em}
+.mini{list-style:none}
+.mini li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mini li:last-child{border-bottom:0}
+.mini b{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600}
+footer{color:var(--grey);font-size:13px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--ink);font-weight:700;text-decoration:none}
+@media(max-width:780px){.kpis,.cols{grid-template-columns:1fr}.donut-wrap{grid-template-columns:1fr;justify-items:center}.mini{width:100%}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <nav>
-    <div class="brand">HIKMAL</div>
-    <a href="/">Portfolio</a>
+    <div class="brand"><span class="avatar">H</span>HIKMAL</div>
+    <a href="/">Portfolio ↗</a>
   </nav>
 
   <p class="kicker">Repair Performance · December 2026</p>
-  <h1>Quality inspection &amp; repair, measured.</h1>
+  <h1>140+ units.<br>Three weeks.</h1>
   <p class="lede">Technical Consultant in the Quality Inspection and Repair Team at Kitar, Jakarta. I inspect and repair Apple devices, diagnose from symptoms and system logs before replacing parts, and isolate faults across flex cables, modules, and the logic board.</p>
-  <p class="meta">Jakarta, Indonesia · Started December 2026 · Updated 30 December 2026</p>
+  <div class="pills">
+    <span class="pill">Quality Inspection</span>
+    <span class="pill light">Apple Repair</span>
+    <span class="pill light">Board-Level Diagnostics</span>
+    <span class="pill light">Jakarta, Indonesia</span>
+  </div>
 
   <section class="grid kpis" aria-label="Key numbers">
-    <div class="card kpi"><div class="num">140+</div><div class="label">units handled in the first three weeks</div></div>
-    <div class="card kpi"><div class="num">~47</div><div class="label">units per week on average</div></div>
-    <div class="card kpi"><div class="num">5</div><div class="label">inspection areas: camera, audio, sensors, charging, physical condition</div></div>
+    <div class="card"><div class="num">140+</div><div class="label">units handled in the first three weeks</div></div>
+    <div class="card"><div class="num">~47</div><div class="label">units per week on average</div></div>
+    <div class="card"><div class="num">5</div><div class="label">inspection areas on every unit</div></div>
   </section>
 
   <section class="grid cols">
-    <div class="card">
-      <h2>Throughput</h2>
-      <p class="sub">December 2026, first three weeks in role.</p>
-      <div class="bar-row"><span>Total units</span><div class="bar-track"><div class="bar" style="width:100%"></div></div><span class="bar-val">140+</span></div>
-      <div class="bar-row"><span>Weekly average</span><div class="bar-track"><div class="bar grey" style="width:34%"></div></div><span class="bar-val">~47</span></div>
-      <p class="note">Public figures are rounded aggregates. Internal records, customer data, and order details stay private.</p>
+    <div class="card white">
+      <h2>Cumulative throughput</h2>
+      <p class="sub">Units handled across the first three weeks, at average pace.</p>
+      <svg viewBox="0 0 640 320" role="img" aria-label="Area chart: cumulative units rising from about 47 in week 1 to 94 in week 2 and 140 plus in week 3">
+        <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a0a" stop-opacity=".16"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/></linearGradient></defs>
+        <g stroke="#e5e7eb" stroke-width="1">
+          <line x1="56" y1="40" x2="610" y2="40"/><line x1="56" y1="110" x2="610" y2="110"/><line x1="56" y1="180" x2="610" y2="180"/><line x1="56" y1="250" x2="610" y2="250"/>
+        </g>
+        <text class="axis" x="8" y="45">140</text><text class="axis" x="14" y="115">100</text><text class="axis" x="20" y="185">50</text><text class="axis" x="26" y="255">0</text>
+        <path d="M56,250 L240,180 L425,110 L610,40 L610,250 Z" fill="url(#fill)"/>
+        <path d="M56,250 L240,180 L425,110 L610,40" fill="none" stroke="#0a0a0a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="240" cy="180" r="7" fill="#fff" stroke="#0a0a0a" stroke-width="4"/>
+        <circle cx="425" cy="110" r="7" fill="#fff" stroke="#0a0a0a" stroke-width="4"/>
+        <circle cx="610" cy="40" r="7" fill="#0a0a0a"/>
+        <text class="val" x="216" y="158">~47</text>
+        <text class="val" x="401" y="88">~94</text>
+        <text class="val" x="552" y="26">140+</text>
+        <text class="axis" x="214" y="282">Week 1</text>
+        <text class="axis" x="399" y="282">Week 2</text>
+        <text class="axis" x="570" y="282">Week 3</text>
+      </svg>
+      <p class="note">Rounded public aggregate at average weekly pace. Internal records stay private.</p>
     </div>
+
     <div class="card">
-      <h2>How I diagnose</h2>
-      <p class="sub">Evidence first, parts second.</p>
-      <ul>
-        <li><b>Symptoms + logs</b> — read the failure before opening the unit.</li>
-        <li><b>Comparison testing</b> — separate flex, module, and board faults.</li>
-        <li><b>Isolation</b> — disconnect and retest to pin the exact path.</li>
-      </ul>
+      <h2>Throughput mix</h2>
+      <p class="sub">Total vs. weekly average.</p>
+      <div class="donut-wrap">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Donut chart showing 140 plus total units">
+          <circle cx="100" cy="100" r="78" fill="none" stroke="#e5e7eb" stroke-width="26"/>
+          <circle cx="100" cy="100" r="78" fill="none" stroke="#0a0a0a" stroke-width="26" stroke-dasharray="490" stroke-dashoffset="0" transform="rotate(-90 100 100)" stroke-linecap="round"/>
+          <text class="donut-center" x="100" y="102" text-anchor="middle">140+</text>
+          <text class="donut-sub" x="100" y="124" text-anchor="middle">TOTAL UNITS</text>
+        </svg>
+        <ul class="mini">
+          <li><span>Total handled</span><b>140+</b></li>
+          <li><span>Weekly average</span><b>~47</b></li>
+          <li><span>Period</span><b>3 weeks</b></li>
+          <li><span>Updated</span><b>30 Dec 2026</b></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section class="grid">
+  <section class="grid cols">
+    <div class="card white">
+      <h2>Inspection coverage</h2>
+      <p class="sub">Five checks applied across handled units.</p>
+      <div class="legend"><span><span class="dot"></span>Checked</span><span><span class="dot grey"></span>Scope</span></div>
+      <svg viewBox="0 0 640 300" role="img" aria-label="Bar chart of five inspection areas: camera, audio, sensors, charging, physical condition">
+        <g font-size="14" font-weight="700" fill="#0a0a0a">
+          <text x="0" y="34">Camera</text><text x="0" y="92">Audio</text><text x="0" y="150">Sensors</text><text x="0" y="208">Charging</text><text x="0" y="266">Physical</text>
+        </g>
+        <g>
+          <rect x="110" y="14" width="470" height="26" rx="13" fill="#f3f4f6"/><rect x="110" y="14" width="470" height="26" rx="13" fill="#0a0a0a"/>
+          <rect x="110" y="72" width="470" height="26" rx="13" fill="#f3f4f6"/><rect x="110" y="72" width="470" height="26" rx="13" fill="#0a0a0a"/>
+          <rect x="110" y="130" width="470" height="26" rx="13" fill="#f3f4f6"/><rect x="110" y="130" width="470" height="26" rx="13" fill="#0a0a0a"/>
+          <rect x="110" y="188" width="470" height="26" rx="13" fill="#f3f4f6"/><rect x="110" y="188" width="470" height="26" rx="13" fill="#0a0a0a"/>
+          <rect x="110" y="246" width="470" height="26" rx="13" fill="#f3f4f6"/><rect x="110" y="246" width="470" height="26" rx="13" fill="#0a0a0a"/>
+        </g>
+        <g font-size="13" font-weight="800" fill="#fff" text-anchor="end">
+          <text x="562" y="32">✓</text><text x="562" y="90">✓</text><text x="562" y="148">✓</text><text x="562" y="206">✓</text><text x="562" y="264">✓</text>
+        </g>
+      </svg>
+      <p class="note">Coverage scope, not a pass-rate claim.</p>
+    </div>
+
     <div class="card">
-      <h2>Diagnostic patterns handled</h2>
-      <p class="sub">Anonymized case patterns from December 2026.</p>
-      <ul>
-        <li><b>Recurring restarts</b> — panic-log analysis to trace the failing subsystem.</li>
-        <li><b>Dead compass</b> — magnetometer and magnetic-interference isolation.</li>
-        <li><b>Muffled recording audio</b> — microphone path comparison across front, rear, and voice-memo tests.</li>
+      <h2>Diagnostic patterns</h2>
+      <p class="sub">Anonymized cases, December 2026.</p>
+      <ul class="rows">
+        <li><span class="idx">01</span><div><b>Recurring restarts</b><span>Panic-log analysis to trace the failing subsystem.</span></div></li>
+        <li><span class="idx">02</span><div><b>Dead compass</b><span>Magnetometer and magnetic-interference isolation.</span></div></li>
+        <li><span class="idx">03</span><div><b>Muffled recording audio</b><span>Microphone path compared across front, rear, and voice-memo tests.</span></div></li>
       </ul>
     </div>
-  </section>
-
-  <section class="grid timeline" aria-label="Timeline">
-    <div class="card step"><div class="when">Dec 2026</div><p>Joined Kitar's Quality Inspection and Repair Team in Jakarta.</p></div>
-    <div class="card step"><div class="when">First 3 weeks</div><p>140+ Apple units inspected and repaired across camera, audio, sensor, charging, and physical checks.</p></div>
-    <div class="card step"><div class="when">Ongoing</div><p>Weekly performance tracking, with public aggregates refreshed monthly.</p></div>
   </section>
 
   <section class="grid">
     <div class="card">
       <h2>Skills</h2>
+      <p class="sub">Board-level first, quality always.</p>
       <div class="chips">
         <span class="chip">Apple Repair</span><span class="chip">Board-Level Repair</span><span class="chip">Microsoldering</span><span class="chip">Logic Board Repair</span><span class="chip">Chip-Level Repair</span><span class="chip">Face ID Repair</span><span class="chip">Quality Inspection</span><span class="chip">Hardware Diagnostics</span>
       </div>
@@ -113,8 +172,8 @@ footer a{color:var(--soft)}
   </section>
 
   <footer>
-    <span>Hikmal — Technical Consultant, Quality Inspection &amp; Repair</span>
-    <span><a href="/">hikmalalfatih.github.io</a></span>
+    <span>Hikmal · Technical Consultant, Quality Inspection &amp; Repair · Kitar, Jakarta</span>
+    <a href="/">hikmalalfatih.github.io</a>
   </footer>
 </div>
 </body>
