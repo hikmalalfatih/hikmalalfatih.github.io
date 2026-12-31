@@ -151,6 +151,15 @@ th:first-child,td:first-child{text-align:left}
 thead th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);background:#fafafa}
 tbody tr:last-child td{border-bottom:0}
 tfoot td{font-weight:800;border-top:2px solid var(--ink)}
+.shift{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch;margin-top:34px}
+.shift .card{margin:0}
+.shift h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:10px}
+.shift .big{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.shift p{color:#3f3f46;margin-top:8px;font-size:15px}
+.shift-arrow{display:grid;place-items:center;font-size:34px;font-weight:800}
+.shift .now{background:var(--ink);color:#fff}
+.shift .now h3{color:#a1a1aa}.shift .now p{color:#d4d4d8}
+@media(max-width:780px){.shift{grid-template-columns:1fr}.shift-arrow{transform:rotate(90deg);padding:2px 0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}.reveal{opacity:1}.line-path,.donut-ring{stroke-dashoffset:0}.area-path{opacity:1}.pt,.cov-bar{transform:none}}
 </style>
 </head>
@@ -172,6 +181,21 @@ tfoot td{font-weight:800;border-top:2px solid var(--ink)}
     <span class="pill light">Board-Level Diagnostics</span>
     <span class="pill light">Jakarta, Indonesia</span>
   </div>
+
+
+  <section class="shift reveal" aria-label="How the work changed">
+    <div class="card">
+      <h3>Then · Applenesia</h3>
+      <div class="big">A relaxed pace.</div>
+      <p>1–2 units a day, mostly familiar work: LCD and battery replacements, one case at a time.</p>
+    </div>
+    <div class="shift-arrow" aria-hidden="true">→</div>
+    <div class="card now">
+      <h3>Now · Kitar</h3>
+      <div class="big">Focused, varied, fast.</div>
+      <p>Peak days above 10 units across 31 issue categories: power faults, cameras, audio, display, Face ID, sensors, and board-level diagnosis under quality inspection.</p>
+    </div>
+  </section>
 
   <section class="grid reveal kpis" aria-label="Key numbers">
     <div class="card"><div class="num" data-count="140" data-suffix="+">0+</div><div class="label">units handled since 10 Dec 2026</div></div>
