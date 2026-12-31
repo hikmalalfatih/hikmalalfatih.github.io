@@ -137,6 +137,20 @@ img,svg{max-width:100%}
   .num{font-size:42px}
   h2{font-size:20px}
 }
+.fold summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:20px;font-weight:800;letter-spacing:-.01em;min-height:44px}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"+";font-size:26px;font-weight:400;line-height:1;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.fold[open] summary::after{transform:rotate(45deg)}
+.fold-hint{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-left:auto}
+.fold .grid{margin-top:18px}
+.fold[open] .bar-fill{animation:grow 1.1s cubic-bezier(.22,1,.36,1) forwards}
+.table-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;min-width:420px}
+th,td{padding:10px 14px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);background:#fafafa}
+tbody tr:last-child td{border-bottom:0}
+tfoot td{font-weight:800;border-top:2px solid var(--ink)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}.reveal{opacity:1}.line-path,.donut-ring{stroke-dashoffset:0}.area-path{opacity:1}.pt,.cov-bar{transform:none}}
 </style>
 </head>
@@ -159,6 +173,10 @@ img,svg{max-width:100%}
     <span class="pill light">Jakarta, Indonesia</span>
   </div>
 
+  <section class="grid reveal">
+    <details class="card white fold">
+      <summary><span>Past record: Applenesia, Sep–Nov 2026</span><span class="fold-hint">Tap to expand</span></summary>
+      <p class="sub" style="margin-top:14px">Older data note: the only past record I kept is these three months at Applenesia. My earlier work at Eka Putra Berkat and iColor Digital was never recorded, so no numbers from those years appear here.</p>
   <section class="grid reveal cols">
     <div class="card white">
       <h2>Where it started: Applenesia</h2>
@@ -200,6 +218,8 @@ img,svg{max-width:100%}
       </div>
       <p class="note">Applenesia: Sep–Nov 2026 monthly reports. Kitar: 10–30 Dec 2026, rounded public aggregate. Internal records stay private.</p>
     </div>
+  </section>
+    </details>
   </section>
 
   <section class="grid reveal kpis" aria-label="Key numbers">
@@ -309,6 +329,14 @@ img,svg{max-width:100%}
         <span class="chip">Microphone · 7</span>
         <span class="chip">Wired Charging · 7</span>
       </div>
+      <details class="fold" style="margin-top:22px">
+        <summary><span>Full detail: all 31 categories</span><span class="fold-hint">Tap to expand</span></summary>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Issue category</th><th>Done Repair</th><th>Pass</th><th>Not Pass</th></tr></thead>
+          <tbody><tr><td>Power On Status</td><td>35</td><td>26</td><td>9</td></tr><tr><td>Battery Condition</td><td>22</td><td>21</td><td>1</td></tr><tr><td>Rear Main Camera</td><td>17</td><td>14</td><td>3</td></tr><tr><td>Speaker</td><td>9</td><td>6</td><td>3</td></tr><tr><td>Battery Physical Condition</td><td>9</td><td>8</td><td>1</td></tr><tr><td>Microphone</td><td>7</td><td>5</td><td>2</td></tr><tr><td>Wired Charging</td><td>7</td><td>5</td><td>2</td></tr><tr><td>Earpiece</td><td>4</td><td>2</td><td>2</td></tr><tr><td>Earpiece / Speaker</td><td>4</td><td>4</td><td>0</td></tr><tr><td>Back Cover</td><td>4</td><td>3</td><td>1</td></tr><tr><td>Volume Buttons</td><td>4</td><td>3</td><td>1</td></tr><tr><td>Camera Lens Glass</td><td>3</td><td>2</td><td>1</td></tr><tr><td>Display Status</td><td>3</td><td>3</td><td>0</td></tr><tr><td>NFC</td><td>3</td><td>2</td><td>1</td></tr><tr><td>Telephoto Camera</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Silent Switch</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Pressure Marks / LCD Leakage</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Cellular Network</td><td>2</td><td>2</td><td>0</td></tr><tr><td>Vibration Motor</td><td>2</td><td>1</td><td>1</td></tr><tr><td>SIM Detection</td><td>2</td><td>1</td><td>1</td></tr><tr><td>GPS Location</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Compass</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Front Camera</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Face ID</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Color & Brightness</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Proximity Sensor</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Front Screen Glass</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Touch Function</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Ultra Wide Camera</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Video Recording</td><td>1</td><td>1</td><td>0</td></tr><tr><td>True Tone</td><td>1</td><td>0</td><td>1</td></tr></tbody>
+          <tfoot><tr><td>Total</td><td>154</td><td>124</td><td>30</td></tr></tfoot>
+        </table></div>
+      </details>
       <p class="note">Grouped public aggregate, updated monthly. Internal records, names, and device identifiers stay private.</p>
     </div>
   </section>
